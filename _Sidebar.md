@@ -9,6 +9,8 @@
 - [엔진마다 값이 갈리는 SQL](cross-engine-sql)
 - [Claude Code CLI](claude-code-cli)
 - [Spark를 K8s 위로](spark-on-k8s)
+- [빈 클러스터를 세우며](k8s-bootstrap)
+- [kubectl로 판정하기](kubectl-judgement)
 
 **정본은 저장소에**
 
