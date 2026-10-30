@@ -7,6 +7,7 @@
 - [Dagster 오케스트레이션](dagster-orchestration)
     - [Dagster 파티션](dagster-partitions)
 - [엔진마다 값이 갈리는 SQL](cross-engine-sql)
+- [Airflow를 클러스터 안에](airflow-on-k8s)
 
 **컴퓨트**
 
@@ -19,12 +20,18 @@
 
 - [빈 클러스터를 세우며](k8s-bootstrap)
 - [오퍼레이터를 둘 것인가](k8s-operators)
+- [ArgoCD로 수렴시키며](argocd-bootstrap)
+- [Terraform 스택을 둘로](terraform-stacks)
+- [Iceberg JDBC 카탈로그](iceberg-catalog)
+- [클러스터 밖에 S3를](seaweedfs-s3)
+- [클러스터 안 Prometheus](prometheus-monitoring)
 
 **방법론**
 
 - [읽는 법](how-to-read)
     - [kubectl로 판정하기](kubectl-judgement)
 - [Claude Code CLI](claude-code-cli)
+- [분석을 세 층에](analysis-layers)
 
 **정본은 저장소에**
 
